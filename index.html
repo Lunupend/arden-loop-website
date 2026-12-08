@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Arden Loop brings hands-free voice interaction to ChatGPT on desktop Chrome.">
+<title>Arden Loop — Hands-Free Voice Chat</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #f8f4ff;
+  background: radial-gradient(
+    ellipse at top,
+    #39136b,
+    #170b2d 45%,
+    #0c0717 85%
+  );
+  line-height: 1.7;
+}
+
+header {
+  padding: 25px;
+  text-align: center;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #d8b4fe;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 24px;
+}
+
+.hero {
+  text-align: center;
+  padding: 45px 10px 55px;
+}
+
+.robot {
+  position: relative;
+  width: 112px;
+  height: 100px;
+  margin: 0 auto 35px;
+  border: 3px solid #38d9ff;
+  border-radius: 28px;
+  background: linear-gradient(
+    145deg, #152b42, #080f20
+  );
+  box-shadow:
+    0 0 15px #22d3ee88,
+    0 0 45px #9333ea,
+    0 0 85px #7e22ce88,
+    inset 0 0 15px #22d3ee33;
+}
+
+.eye {
+  position: absolute;
+  top: 26px;
+  width: 15px;
+  height: 18px;
+  background: #67e8f9;
+  border-radius: 5px;
+  box-shadow: 0 0 12px #22d3ee;
+  animation: blink 6s infinite;
+}
+
+.eye.left {
+  left: 25px;
+}
+
+.eye.right {
+  right: 25px;
+}
+
+.mouth {
+  position: absolute;
+  bottom: 19px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 25px;
+  height: 18px;
+  border: 2px solid #67e8f9;
+  border-radius: 8px 8px 13px 13px;
+  background: #071522;
+  box-shadow: 0 0 9px #22d3ee88;
+  animation: talking 1.5s infinite;
+}
+
+@keyframes blink {
+  0%, 45%, 49%, 100% {
+    transform: scaleY(1);
+  }
+  47% {
+    transform: scaleY(.1);
+  }
+}
+
+@keyframes talking {
+  0%, 100% {
+    height: 18px;
+    width: 25px;
+  }
+  35% {
+    height: 24px;
+    width: 20px;
+  }
+  70% {
+    height: 10px;
+    width: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eye, .mouth {
+    animation: none;
+  }
+}
+
+h1 {
+  font-size: clamp(40px, 7vw, 72px);
+  line-height: 1.12;
+  margin: 20px 0;
+}
+
+h2 {
+  color: #d8b4fe;
+  margin-top: 0;
+}
+
+.accent {
+  color: #c084fc;
+}
+
+.subtitle {
+  font-size: 21px;
+  color: #ddd0f4;
+}
+
+.panel {
+  background: #211336;
+  border: 1px solid #63369b;
+  border-radius: 20px;
+  padding: 30px;
+  margin: 25px 0;
+  box-shadow: 0 8px 30px #00000030;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+}
+
+.features li {
+  padding: 9px 0;
+}
+
+.features li::before {
+  content: "✓";
+  color: #c084fc;
+  font-weight: bold;
+  margin-right: 12px;
+}
+
+.price {
+  font-size: 72px;
+  line-height: 1.2;
+  font-weight: 800;
+  color: #c084fc;
+  text-shadow: 0 0 25px #9333ea66;
+}
+
+.center {
+  text-align: center;
+}
+
+.release {
+  background: linear-gradient(
+    135deg, #9333ea, #6d28d9
+  );
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 25px;
+  font-weight: bold;
+}
+
+a {
+  color: #67e8f9;
+  overflow-wrap: anywhere;
+}
+
+footer {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  padding: 30px;
+  color: #b9a6d3;
+  font-size: 14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>ARDEN LOOP</header>
+
+<main>
+
+<section class="hero">
+
+<div class="robot" aria-hidden="true">
+  <div class="eye left"></div>
+  <div class="eye right"></div>
+  <div class="mouth"></div>
+</div>
+
+<p class="accent">HANDS-FREE VOICE CHAT</p>
+
+<h1>
+Keep talking.<br>
+<span class="accent">Keep living.</span>
+</h1>
+
+<p class="subtitle">
+Speak naturally. Get voice responses.<br>
+Keep your hands free.
+</p>
+
+<p>
+Designed for ChatGPT on desktop Google Chrome.
+</p>
+
+</section>
+
+<section class="panel">
+
+<h2>Meet Arden Loop</h2>
+
+<p>
+Arden Loop is an independent browser extension
+designed to make conversations with ChatGPT
+more natural and convenient.
+</p>
+
+<p>
+Whether you're cooking, cleaning, working,
+or simply relaxing across the room, Arden Loop
+lets you keep the conversation going without
+constantly returning to your keyboard.
+</p>
+
+</section>
+
+<section class="panel">
+
+<h2>How it works</h2>
+
+<ul class="features">
+<li>Speak your message naturally.</li>
+<li>Say your voice command to submit it.</li>
+<li>Hear replies using ChatGPT's native Read Aloud feature.</li>
+<li>Automatically return to listening mode.</li>
+<li>Follow your conversation with an animated robot mascot.</li>
+<li>Start and stop hands-free interaction when you choose.</li>
+</ul>
+
+<p>
+Less clicking. More conversation.
+</p>
+
+</section>
+
+<section class="panel center">
+
+<h2>One purchase. No subscription.</h2>
+
+<div class="price">$3.13</div>
+
+<p>USD — One-time payment</p>
+
+<p>
+Lifetime access to the purchased edition,
+subject to continued platform compatibility.
+</p>
+
+<p>
+No monthly fees.<br>
+No recurring charges.
+</p>
+
+<div class="release">
+Coming soon to the Chrome Web Store
+</div>
+
+<p>
+Arden Loop is currently preparing for public
+release and is not yet available for purchase.
+</p>
+
+<p>
+A separate ChatGPT account is required.
+Any applicable ChatGPT subscription costs
+are not included.
+</p>
+
+</section>
+
+<section class="panel">
+
+<h2>Payments and refunds</h2>
+
+<p>
+Payments will be handled through ExtensionPay
+and Stripe.
+</p>
+
+<p>
+All purchases are final, except where refunds
+are required by law.
+</p>
+
+</section>
+
+<section class="panel">
+
+<h2>Privacy</h2>
+
+<p>
+Arden Loop requires microphone access for
+its voice interaction features.
+Voice recognition and AI conversations
+are subject to the privacy practices of
+the relevant browser and AI service providers.
+</p>
+
+<p>
+Payment information will be handled by
+ExtensionPay and Stripe.
+Additional extension-specific privacy disclosures
+will be provided before public release.
+</p>
+
+</section>
+
+<section class="panel">
+
+<h2>Customer support</h2>
+
+<p>
+Have a question, suggestion, or technical issue?
+We would love to hear from you.
+</p>
+
+<p>
+<a href="mailto:luna.jodi66@gmail.com">
+luna.jodi66@gmail.com
+</a>
+</p>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>
+&copy; 2026 Arden Loop. All rights reserved.
+</p>
+
+<p>
+Arden Loop is an independent product and is not
+affiliated with, sponsored by, or endorsed by
+OpenAI or Google.
+</p>
+
+</footer>
+
+</body>
+</html>
